@@ -1,4 +1,3 @@
-
 To track and add reference weight for each mouse during water restriction, the code will look for a file named `mouse_reference_weight.xlsx` in the following location on the lab server: `M:\analysis\<FirstName>_<Surname>\mice_info`. 
 
 
